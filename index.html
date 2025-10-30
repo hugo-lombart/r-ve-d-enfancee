@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rêve d'Enfance</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <h1>RÊVE D'ENFANCE</h1>
+    <p class="subtitle">Association Étudiante</p>
+  </header>
+
+  <section class="intro">
+    <p>
+      Rêve d'Enfance est une association dont la mission principale est d'organiser des sorties pour les enfants atteints ou en rémission du cancer. 
+      Organisant des sorties mensuelles et une croisière de 10 jours chaque année, l'association réunit des enfants de tous âges (de 7 à 17 ans) et leur offre la possibilité de sortir de l'hôpital et de participer à de nombreuses activités.
+    </p>
+    <img src="revedenfance.pdf" alt="Logo Rêve d'Enfance" class="logo">
+  </section>
+
+  <section class="content">
+    <h2>L’histoire de l’association</h2>
+    <p>
+      Rêve d’Enfance a été créée en 2001 par <strong>Benoît Chatillon</strong>, qui fut lui-même atteint d’une leucémie étant enfant. Cette expérience l’ayant profondément marqué, il a cherché à travers cette association à proposer aux enfants des activités auxquelles il aurait lui-même aimé participer quand il était malade. 
+      Depuis 2001, l’association s’est considérablement développée : à la croisière initiale se sont ajoutées les diverses sorties mensuelles, de nouveaux sponsors sont venus l’épauler et de plus en plus d’enfants sont accompagnés chaque année.
+    </p>
+
+    <h2>La Mission</h2>
+    <p>
+      L’objectif est de donner aux enfants souffrant d’un cancer ou en rémission une chance d’échapper aux problèmes de leur vie quotidienne et de leur faire vivre des moments conviviaux et fédérateurs.
+    </p>
+
+    <h2>Événements clés</h2>
+    <ul>
+      <li>Des visites à l’hôpital Trousseau chaque semaine.</li>
+      <li>Une sortie mensuelle : karting, musée, cours de cuisine, etc.</li>
+      <li>La croisière annuelle en Corse, chaque mois de juin.</li>
+    </ul>
+
+    <div class="gallery">
+      <img src="karting.pdf" alt=" atelier cuisine">
+      <img src="croisiere.pdf" alt="Croisière">
+      <img src="enfants.pdf" alt="Enfants à l'hôpital">
+    </div>
+
+    <h2>Pourquoi rejoindre l’association ?</h2>
+    <p>
+      Rejoindre Rêve d’Enfance, c’est se mettre au service d’enfants qui n’ont pas eu la chance de vivre une jeunesse normale. 
+      C’est une expérience unique, humaine et marquante, qui fait grandir et donne du sens.
+    </p>
+
+    <h2>Membres et Sponsors</h2>
+    <p>
+      Le président actuel est <strong>Mathilde Fournier</strong>. L’association compte <strong>14 membres</strong>.  
+      Les sponsors principaux sont : Accuracy, Auchan, la Ligue contre le Cancer, les Pièces Jaunes et le Crédit Agricole.
+    </p>
+  </section>
+
+  <section class="contact">
+    <h2>Contact</h2>
+    <p>📧 Email : association.revedenfance@hec.edu</p>
+  </section>
+
+  <section class="formulaire">
+    <h2>📝 QUESTIONNAIRE</h2>
+    <form>
+      <label for="nom">Nom :</label>
+      <input type="text" id="nom" name="nom" required>
+
+      <label for="prenom">Prénom :</label>
+      <input type="text" id="prenom" name="prenom" required>
+
+      <p>Êtes-vous prêt à faire un don ?</p>
+      <div class="don-options">
+        <label><input type="radio" name="don" value="oui"> Oui</label>
+        <label><input type="radio" name="don" value="non"> Non</label>
+      </div>
+
+      <button type="submit">Envoyer</button>
+    </form>
+  </section>
+
+  <!-- 🔵 SECTION AJOUTÉE : PARTENAIRES -->
+  <section class="partenaires">
+    <h2>🤝 Nos partenaires</h2>
+    <p>Nous avons la chance de collaborer avec des partenaires engagés :</p>
+
+    <div class="logos">
+      <img src="logo accuracy.pdf" alt="Accuracy">
+      <img src="logo ligue.pdf" alt="Ligue contre le cancer">
+      <img src="logo nhood.pdf" alt="HEC Paris">
+    </div>
+
+    <p>
+      Cependant, nous sommes en recherche permanente de nouveaux partenaires afin de proposer le plus d’activités possible aux enfants et d’organiser la croisière chaque année.
+    </p>
+
+    <button class="info-btn">En savoir plus</button>
+  </section>
+
+  <!-- 🟣 SECTION AJOUTÉE : DEVENIR PARTENAIRE -->
+  <section class="partenaire-form">
+    <h2>Devenir partenaire</h2>
+    <p>
+      Si vous êtes intéressé pour devenir partenaire ou donateur, n'hésitez pas à nous contacter ou à compléter le formulaire ci-dessous :
+    </p>
+
+    <form>
+      <label for="prenom2">Prénom :</label>
+      <input type="text" id="prenom2" name="prenom2" required>
+
+      <label for="nom2">Nom :</label>
+      <input type="text" id="nom2" name="nom2" required>
+
+      <label for="email2">E-mail :</label>
+      <input type="email" id="email2" name="email2" required>
+
+      <label for="message2">Laissez-nous un message :</label>
+      <textarea id="message2" name="message2" rows="5" placeholder="Votre message..."></textarea>
+
+      <button type="submit">Envoyer</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Rêve d'Enfance - Tous droits réservés</p>
+  </footer>
+
+</body>
+</html>
